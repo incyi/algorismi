@@ -9,6 +9,73 @@ title: HomeLab
 <a href="about">About</a> -
 <a href="contact">Contact</a>
 
+# Operational Technology Laboratorium
+OT LAB
+
+## PLC
+
+Type | Spec | Link
+--- | --- | ---
+Name | ***** |
+Make | Siemens |
+Model | LOGO! V9 12/24 RCE |
+Type | 6ED1052-1MD08-0BA3 |
+FW Version | v9.0.0.0 |
+
+--- | --- | ---
+
+## Engineering Station
+
+Type | Spec | Link
+--- | --- | ---
+Name | ***** |
+Make | Lenovo |
+Model | M75Q G2 |
+Case | M75Q G2 Tiny |
+Motherboard | AM4 Socket - AMD Pro 565 Chipset |
+Processor | AMD Ryzen 5 Pro 5650GE |
+Graphics | AMD Radeon RX Vega 7 |
+Ramm | 8GB DDR4 SO-DIMM |
+Disk 1 | 256GB NVME SSD |
+Power adapter | Lenovo 65W Adapter |
+Power usage | * |
+Operating System | Microsoft Windows 11 Professional 64-bit |
+--- | --- | ---
+
+## Asset Management Station
+
+Type | Spec | Link
+--- | --- | ---
+Name | ***** |
+Make | Raspberry Pi |
+Model | B |
+Case | Plastic |
+Ramm | 512MB |
+Storage | 16GB Micro-SD |
+Operating System | Raspbian |
+--- | --- | ---
+
+## 24V Power Supply
+
+Type | Spec | Link
+--- | --- | ---
+Name | ***** |
+Make | MeanWell |
+Model | HDR-60-24 |
+--- | --- | ---
+
+## 250V AC Circuit breaker
+
+Type | Spec | Link
+--- | --- | ---
+Name | ***** |
+Make | Emat |
+Model | EGN16-32 |
+Fuse | 6A |
+Switch-off characteristic | B |
+--- | --- | ---
+
+
 # Home Laboratorium
 
 ## Synology NAS
