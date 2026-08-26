@@ -21,7 +21,6 @@ Make | Siemens |
 Model | LOGO! V9 12/24 RCE |
 Type | 6ED1052-1MD08-0BA3 |
 FW Version | v9.0.0.0 |
-
 --- | --- | ---
 
 ## Engineering Station
@@ -30,15 +29,15 @@ Type | Spec | Link
 --- | --- | ---
 Name | ***** |
 Make | Lenovo |
-Model | M75Q G2 |
-Case | M75Q G2 Tiny |
+Model | M75q G2 |
+Case | M75q G2 Tiny |
 Motherboard | AM4 Socket - AMD Pro 565 Chipset |
 Processor | AMD Ryzen 5 Pro 5650GE |
-Graphics | AMD Radeon RX Vega 7 |
-Ramm | 8GB DDR4 SO-DIMM |
-Disk 1 | 256GB NVME SSD |
+Graphics | AMD Radeon Graphics |
+Ramm | 2 * 8GB SK Hynix DR4 3200MHz SO-DIMM |
+Disk 1 | Toshiba 256GB NVME SSD M.2 2280 PCIe 3.1 4x |
+Disk 2 | Seagate Momentus 7200.4 320GB 2,5" S-ATA HDD |
 Power adapter | Lenovo 65W Adapter |
-Power usage | * |
 Operating System | Microsoft Windows 11 Professional 64-bit |
 --- | --- | ---
 
@@ -48,11 +47,20 @@ Type | Spec | Link
 --- | --- | ---
 Name | ***** |
 Make | Raspberry Pi |
-Model | B |
+Model | 4B  |
 Case | Plastic |
-Ramm | 512MB |
-Storage | 16GB Micro-SD |
+Ramm | 2GB |
+Storage | 64GB Micro-SD |
 Operating System | Raspbian |
+--- | --- | ---
+
+## Moxa Industrial Managed Switch
+
+Type | Spec | Link
+--- | --- | ---
+Name | ***** |
+Make | Moxa |
+Model | EDS-405A |
 --- | --- | ---
 
 ## 24V Power Supply
@@ -93,7 +101,6 @@ Disk 1 | WD Red 10TB WD100EFAX |
 Disk 2 | Seagate Ironwolf Pro 10TB ST10000NE0008 |
 External USB Disk | Seagate Expansion Portable 4TB  |
 Power adapter | Synology 60 Watt 12 Volt |
-Power usage | * |
 Fan | Noctua NF-A9 FLX |
 --- | --- | ---
 
@@ -117,7 +124,7 @@ VPN Server | WireGuard |
 
 Type | Spec | Link
 --- | --- | ---
-Name | pivpn01 |
+Name | ***** |
 Make | Raspberry Pi |
 Model | 4 |
 Case | Plastic |
@@ -130,9 +137,8 @@ Operating System | Raspbian |
 
 Type | Spec | Link
 --- | --- | ---
-Name | switch01 |
+Name | ***** |
 Make | Netgear |
 Model | Prosafe GS105E v2 |
-Power usage | * |
 Power adapter | Netgear AC-DC Adapter 12V 1.0A |
 --- | --- | ---
